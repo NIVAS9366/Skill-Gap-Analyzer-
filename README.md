@@ -50,7 +50,6 @@ The analysis shows that **Computer Literacy, Teamwork, and Communication** are t
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 - Google Collab
 - GitHub
 
