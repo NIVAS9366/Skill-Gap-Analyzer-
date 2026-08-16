@@ -1,0 +1,41 @@
+Student_ID,Name,Education_Level,Interested_Domain,Prior_Experience,Skill_Gaps,Gap_Count,Recommended_Training
+S001,Aarav,Diploma,Tailoring & Fashion Design,Self-taught,Teamwork,1,Teamwork and Collaboration Training
+S002,Priya,12th Pass,Data Entry & Office Admin,Unknown,"Communication, Technical_Skill, Teamwork",3,"Communication Skills Training, Technical Skills Training, Teamwork and Collaboration Training"
+S003,Karthik,12th Pass,Digital Marketing,Unknown,Technical_Skill,1,Technical Skills Training
+S004,Divya,12th Pass,Beauty & Wellness,Unknown,"Computer_Literacy, Technical_Skill",2,"Computer Fundamentals Training, Technical Skills Training"
+S005,Rahul,10th Pass,Tailoring & Fashion Design,Internship,"Computer_Literacy, Problem_Solving, Teamwork",3,"Computer Fundamentals Training, Problem Solving Training, Teamwork and Collaboration Training"
+S006,Sneha,Undergraduate,Digital Marketing,Self-taught,"Problem_Solving, Teamwork",2,"Problem Solving Training, Teamwork and Collaboration Training"
+S007,Vijay,Diploma,Data Entry & Office Admin,Unknown,"Communication, Technical_Skill, Problem_Solving, Domain_Knowledge",4,"Communication Skills Training, Technical Skills Training, Problem Solving Training, Domain Knowledge Training"
+S008,Anita,Undergraduate,Web Development,Internship,"Communication, Teamwork",2,"Communication Skills Training, Teamwork and Collaboration Training"
+S009,Suresh,Undergraduate,Carpentry,Unknown,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S010,Meena,Diploma,Tailoring & Fashion Design,Self-taught,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S011,Arjun,Undergraduate,Culinary Arts,Unknown,"Communication, Computer_Literacy, Problem_Solving",3,"Communication Skills Training, Computer Fundamentals Training, Problem Solving Training"
+S012,Kavya,10th Pass,Web Development,Self-taught,Domain_Knowledge,1,Domain Knowledge Training
+S013,Naveen,10th Pass,Carpentry,Unknown,"Computer_Literacy, Teamwork",2,"Computer Fundamentals Training, Teamwork and Collaboration Training"
+S014,Pooja,10th Pass,Electrical Wiring,Prior Job,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S015,Ramesh,12th Pass,Automobile Repair,Unknown,"Communication, Computer_Literacy",2,"Communication Skills Training, Computer Fundamentals Training"
+S016,Lakshmi,12th Pass,Plumbing,Unknown,"Computer_Literacy, Teamwork",2,"Computer Fundamentals Training, Teamwork and Collaboration Training"
+S017,Deepak,12th Pass,Culinary Arts,Unknown,"Communication, Computer_Literacy, Technical_Skill, Teamwork, Domain_Knowledge",5,"Communication Skills Training, Computer Fundamentals Training, Technical Skills Training, Teamwork and Collaboration Training, Domain Knowledge Training"
+S018,Swathi,Undergraduate,Electrical Wiring,Prior Job,"Communication, Computer_Literacy, Teamwork, Domain_Knowledge",4,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training, Domain Knowledge Training"
+S019,Manoj,12th Pass,Data Entry & Office Admin,Prior Job,"Computer_Literacy, Technical_Skill, Problem_Solving, Teamwork",4,"Computer Fundamentals Training, Technical Skills Training, Problem Solving Training, Teamwork and Collaboration Training"
+S020,Radha,12th Pass,Electrical Wiring,Unknown,"Computer_Literacy, Problem_Solving",2,"Computer Fundamentals Training, Problem Solving Training"
+S021,Gokul,12th Pass,Automobile Repair,Self-taught,"Communication, Computer_Literacy",2,"Communication Skills Training, Computer Fundamentals Training"
+S022,Nisha,10th Pass,Data Entry & Office Admin,Self-taught,"Communication, Technical_Skill, Problem_Solving, Teamwork, Domain_Knowledge",5,"Communication Skills Training, Technical Skills Training, Problem Solving Training, Teamwork and Collaboration Training, Domain Knowledge Training"
+S023,Prakash,Undergraduate,Culinary Arts,Internship,"Computer_Literacy, Problem_Solving",2,"Computer Fundamentals Training, Problem Solving Training"
+S024,Uma,10th Pass,Automobile Repair,Internship,"Communication, Problem_Solving, Teamwork",3,"Communication Skills Training, Problem Solving Training, Teamwork and Collaboration Training"
+S025,Bala,Undergraduate,Digital Marketing,Unknown,Domain_Knowledge,1,Domain Knowledge Training
+S026,Revathi,Diploma,Plumbing,Unknown,"Communication, Computer_Literacy",2,"Communication Skills Training, Computer Fundamentals Training"
+S027,Sathish,10th Pass,Culinary Arts,Prior Job,"Computer_Literacy, Teamwork",2,"Computer Fundamentals Training, Teamwork and Collaboration Training"
+S028,Kiruthika,10th Pass,Digital Marketing,Prior Job,Technical_Skill,1,Technical Skills Training
+S029,Harish,Undergraduate,Carpentry,Self-taught,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S030,Preethi,Diploma,Culinary Arts,Unknown,"Computer_Literacy, Teamwork",2,"Computer Fundamentals Training, Teamwork and Collaboration Training"
+S031,Ajay,Diploma,Carpentry,Unknown,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S032,Latha,Diploma,Data Entry & Office Admin,Self-taught,"Problem_Solving, Domain_Knowledge",2,"Problem Solving Training, Domain Knowledge Training"
+S033,Vinoth,10th Pass,Digital Marketing,Prior Job,"Communication, Teamwork",2,"Communication Skills Training, Teamwork and Collaboration Training"
+S034,Geetha,12th Pass,Plumbing,Prior Job,"Communication, Computer_Literacy",2,"Communication Skills Training, Computer Fundamentals Training"
+S035,Senthil,10th Pass,Automobile Repair,Self-taught,"Computer_Literacy, Domain_Knowledge",2,"Computer Fundamentals Training, Domain Knowledge Training"
+S036,Priyanka,Undergraduate,Beauty & Wellness,Self-taught,"Communication, Computer_Literacy, Domain_Knowledge",3,"Communication Skills Training, Computer Fundamentals Training, Domain Knowledge Training"
+S037,Mahesh,Diploma,Electrical Wiring,Unknown,"Computer_Literacy, Problem_Solving, Teamwork",3,"Computer Fundamentals Training, Problem Solving Training, Teamwork and Collaboration Training"
+S038,Sowmya,12th Pass,Web Development,Unknown,Teamwork,1,Teamwork and Collaboration Training
+S039,Ravi,10th Pass,Plumbing,Prior Job,"Communication, Computer_Literacy, Teamwork",3,"Communication Skills Training, Computer Fundamentals Training, Teamwork and Collaboration Training"
+S040,Kalaivani,12th Pass,Digital Marketing,Self-taught,"Problem_Solving, Teamwork, Domain_Knowledge",3,"Problem Solving Training, Teamwork and Collaboration Training, Domain Knowledge Training"

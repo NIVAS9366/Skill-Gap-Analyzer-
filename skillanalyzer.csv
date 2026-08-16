@@ -1,0 +1,41 @@
+Student_ID,Name,Gender,Age,Education_Level,Location,Employment_Status,Prior_Experience,Family_Income_Level,Certification_Status,Preferred_Mode,Interested_Domain,Communication,Computer_Literacy,Technical_Skill,Problem_Solving,Teamwork,Domain_Knowledge
+S001,Aarav,Male,20,Diploma,Urban,Unemployed,Self-taught,Low,Not Certified,Online,Tailoring & Fashion Design,7,5,8,7,4,9
+S002,Priya,Female,20,12th Pass,Rural,Part-time Employed,None,Low,Not Certified,Offline,Data Entry & Office Admin,3,6,4,5,1,5
+S003,Karthik,Female,21,12th Pass,Rural,Part-time Employed,None,Middle,Not Certified,Offline,Digital Marketing,8,9,1,7,7,8
+S004,Divya,Male,22,12th Pass,Rural,Unemployed,None,Low,Not Certified,Online,Beauty & Wellness,6,1,3,5,7,5
+S005,Rahul,Male,20,10th Pass,Urban,Student,Internship,Low,Not Certified,Offline,Tailoring & Fashion Design,6,3,10,3,1,8
+S006,Sneha,Female,24,Undergraduate,Urban,Unemployed,Self-taught,Middle,Certified,Online,Digital Marketing,5,6,7,3,3,5
+S007,Vijay,Male,20,Diploma,Rural,Unemployed,None,Middle,Not Certified,Online,Data Entry & Office Admin,2,8,4,3,7,2
+S008,Anita,Male,17,Undergraduate,Rural,Unemployed,Internship,Middle,Not Certified,Hybrid,Web Development,4,8,7,5,3,6
+S009,Suresh,Male,17,Undergraduate,Rural,Unemployed,None,Low,Not Certified,Offline,Carpentry,4,1,7,7,4,6
+S010,Meena,Male,22,Diploma,Rural,Part-time Employed,Self-taught,Middle,Certified,Online,Tailoring & Fashion Design,2,1,7,6,4,6
+S011,Arjun,Male,18,Undergraduate,Urban,Unemployed,None,Low,Not Certified,Offline,Culinary Arts,3,3,5,3,5,9
+S012,Kavya,Male,17,10th Pass,Urban,Student,Self-taught,Low,Not Certified,Hybrid,Web Development,6,6,5,5,6,4
+S013,Naveen,Male,21,10th Pass,Urban,Student,None,Middle,Not Certified,Online,Carpentry,6,1,6,7,2,8
+S014,Pooja,Female,21,10th Pass,Urban,Unemployed,Prior Job,Middle,Not Certified,Offline,Electrical Wiring,4,1,9,7,2,7
+S015,Ramesh,Male,23,12th Pass,Urban,Part-time Employed,None,Middle,Certified,Online,Automobile Repair,1,2,5,6,5,5
+S016,Lakshmi,Male,23,12th Pass,Urban,Part-time Employed,None,Middle,Not Certified,Online,Plumbing,6,3,8,5,1,10
+S017,Deepak,Female,20,12th Pass,Rural,Unemployed,None,Middle,Not Certified,Offline,Culinary Arts,2,1,3,7,3,3
+S018,Swathi,Female,20,Undergraduate,Urban,Student,Prior Job,Low,Certified,Offline,Electrical Wiring,1,4,9,5,4,4
+S019,Manoj,Female,22,12th Pass,Urban,Unemployed,Prior Job,Low,Not Certified,Offline,Data Entry & Office Admin,6,4,2,3,1,7
+S020,Radha,Male,19,12th Pass,Rural,Unemployed,None,Low,Not Certified,Offline,Electrical Wiring,7,2,7,4,8,8
+S021,Gokul,Male,23,12th Pass,Urban,Unemployed,Self-taught,Low,Not Certified,Hybrid,Automobile Repair,4,1,8,6,6,7
+S022,Nisha,Male,22,10th Pass,Urban,Student,Self-taught,High,Not Certified,Offline,Data Entry & Office Admin,2,10,4,4,2,2
+S023,Prakash,Male,19,Undergraduate,Rural,Student,Internship,Low,Not Certified,Offline,Culinary Arts,8,1,7,4,9,7
+S024,Uma,Female,17,10th Pass,Urban,Unemployed,Internship,High,Not Certified,Hybrid,Automobile Repair,2,6,8,4,3,5
+S025,Bala,Male,18,Undergraduate,Urban,Unemployed,None,Middle,Certified,Online,Digital Marketing,8,8,7,7,6,4
+S026,Revathi,Female,19,Diploma,Urban,Part-time Employed,None,Middle,Not Certified,Offline,Plumbing,2,1,5,6,5,8
+S027,Sathish,Male,17,10th Pass,Urban,Unemployed,Prior Job,Middle,Not Certified,Online,Culinary Arts,6,1,8,5,3,9
+S028,Kiruthika,Male,21,10th Pass,Rural,Unemployed,Prior Job,Middle,Not Certified,Online,Digital Marketing,8,6,4,7,5,9
+S029,Harish,Male,23,Undergraduate,Rural,Student,Self-taught,Middle,Not Certified,Hybrid,Carpentry,3,3,10,5,2,5
+S030,Preethi,Female,18,Diploma,Rural,Part-time Employed,None,Low,Not Certified,Hybrid,Culinary Arts,7,1,7,6,4,6
+S031,Ajay,Male,19,Diploma,Rural,Unemployed,None,Middle,Not Certified,Offline,Carpentry,3,1,9,9,1,10
+S032,Latha,Male,17,Diploma,Rural,Student,Self-taught,Low,Not Certified,Offline,Data Entry & Office Admin,6,7,5,1,7,4
+S033,Vinoth,Male,24,10th Pass,Urban,Student,Prior Job,Low,Not Certified,Online,Digital Marketing,4,8,5,7,3,6
+S034,Geetha,Male,20,12th Pass,Rural,Unemployed,Prior Job,Middle,Not Certified,Online,Plumbing,4,2,10,6,6,8
+S035,Senthil,Female,23,10th Pass,Urban,Student,Self-taught,Low,Not Certified,Online,Automobile Repair,5,3,7,6,5,4
+S036,Priyanka,Male,22,Undergraduate,Rural,Unemployed,Self-taught,High,Not Certified,Offline,Beauty & Wellness,3,1,7,7,7,2
+S037,Mahesh,Female,24,Diploma,Rural,Student,None,High,Not Certified,Offline,Electrical Wiring,6,1,10,3,4,7
+S038,Sowmya,Female,18,12th Pass,Urban,Student,None,High,Not Certified,Offline,Web Development,7,8,7,8,2,6
+S039,Ravi,Male,20,10th Pass,Urban,Student,Prior Job,Low,Certified,Online,Plumbing,1,1,5,5,4,8
+S040,Kalaivani,Male,20,12th Pass,Urban,Unemployed,Self-taught,Low,Not Certified,Hybrid,Digital Marketing,6,8,7,2,2,3
